@@ -1,15 +1,12 @@
 # Contributing to Futureverse
 
-Thank you for considering contributing to the [Futureverse](https://www.futureverse.org/) ecosystem
-of R packages ([`future`](https://future.futureverse.org),
-[`future.apply`](https://future.apply.futureverse.org),
-[`furrr`](https://furrr.futureverse.org), [`doFuture`](https://dofuture.futureverse.org),
-[`parallelly`](https://parallelly.futureverse.org), [`globals`](https://globals.futureverse.org),
-and others under the [futureverse](https://github.com/futureverse) GitHub organization).
+Thank you for considering contributing to the Futureverse ecosystem of R
+packages, which are developed under the
+[futureverse](https://github.com/futureverse) GitHub organization.
 
-This file describes org-wide conventions. Individual repositories may add their own
-`CONTRIBUTING.md` with package-specific detail (e.g. testing instructions); where one exists,
-follow it in addition to this document.
+This page describes conventions that apply to all Futureverse packages. Individual repositories
+may add their own `CONTRIBUTING.md` with package-specific details (e.g. testing instructions);
+where one exists, follow it in addition to this guide.
 
 ## Branching model
 
@@ -43,5 +40,7 @@ By participating in this project, you agree to abide by the
 ## Questions
 
 If you're unsure where to start, open an issue in the specific package repository you're
-interested in, or see the [futureverse.org](https://www.futureverse.org/) site for an overview
-of the ecosystem.
+interested in, or see the [Overview of All Packages](https://www.futureverse.org/packages-overview.html).
+
+The latest version of this guide is at
+<https://www.futureverse.org/contributing.html>.
