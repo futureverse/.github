@@ -32,6 +32,18 @@ request, not `master`/`main`.
 6. Open a pull request against `develop`. Your PR should pass `R CMD check --as-cran`, which is
    also verified by GitHub Actions.
 
+## Use of agentic AI
+
+We do accept contributions based on careful, human use of AI
+assistance. Please state when you have used agentic AI and which tools
+and models were involved.
+
+Please keep in mind that we also have access to AI
+agents. Contributions with minimal human involvement are of much less
+value to us and may even introduce an extra burden that for us to
+perform the same tasks ourselves. This is why we find it useful that
+code contributes are coupled with an issue.
+
 ## Code of Conduct
 
 By participating in this project, you agree to abide by the
